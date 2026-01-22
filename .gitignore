@@ -1,0 +1,7 @@
+slides/*.json
+slides/files/
+media/
+dist/
+__pycache__/
+*.pyc
+

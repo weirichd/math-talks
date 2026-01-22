@@ -1,0 +1,8 @@
+services:
+  manim:
+    build: .
+    working_dir: /work
+    volumes:
+      - .:/work
+    user: "${UID}:${GID}"
+
