@@ -10,10 +10,10 @@ PORT       ?= 8000
 serve:
 	python3 -m http.server $(PORT) --directory $(DIST_DIR)
 
-DOCKER_RUN = UID=$$(id -u) GID=$$(id -g) docker-compose run --rm
+DOCKER_RUN = UID=$$(id -u) GID=$$(id -g) docker compose run --rm
 
 build:
-	UID=$$(id -u) GID=$$(id -g) docker-compose build
+	UID=$$(id -u) GID=$$(id -g) docker compose build
 
 render:
 	$(DOCKER_RUN) manim manim-slides render -q l $(SCENE_FILE) $(SCENE_NAME)
